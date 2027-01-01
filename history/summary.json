@@ -13,7 +13,7 @@
     "time": 2268,
     "timeDay": 82,
     "timeWeek": 3283,
-    "timeMonth": 2550,
+    "timeMonth": 2559,
     "timeYear": 2575,
     "dailyMinutesDown": {
       "2026-03-24": 55
@@ -33,7 +33,7 @@
     "time": 402,
     "timeDay": 220,
     "timeWeek": 280,
-    "timeMonth": 327,
+    "timeMonth": 326,
     "timeYear": 359,
     "dailyMinutesDown": {
       "2026-01-10": 16,
@@ -45,21 +45,21 @@
     "url": "https://rb-machado1.rb.slc.efscloud.net",
     "icon": "https://icons.duckduckgo.com/ip3/rb-machado1.rb.slc.efscloud.net.ico",
     "slug": "machado-backup-vault",
-    "status": "down",
-    "uptime": "99.93%",
-    "uptimeDay": "89.00%",
-    "uptimeWeek": "98.43%",
-    "uptimeMonth": "99.64%",
-    "uptimeYear": "99.94%",
+    "status": "up",
+    "uptime": "99.90%",
+    "uptimeDay": "64.77%",
+    "uptimeWeek": "94.97%",
+    "uptimeMonth": "98.84%",
+    "uptimeYear": "99.88%",
     "time": 1012,
-    "timeDay": 0,
-    "timeWeek": 692,
-    "timeMonth": 821,
-    "timeYear": 1043,
+    "timeDay": 629,
+    "timeWeek": 683,
+    "timeMonth": 822,
+    "timeYear": 1042,
     "dailyMinutesDown": {
       "2026-03-30": 84,
       "2026-07-08": 60,
-      "2027-01-01": 158
+      "2027-01-01": 507
     }
   },
   {
@@ -76,7 +76,7 @@
     "time": 140,
     "timeDay": 60,
     "timeWeek": 117,
-    "timeMonth": 118,
+    "timeMonth": 119,
     "timeYear": 135,
     "dailyMinutesDown": {
       "2026-01-16": 39
@@ -96,7 +96,7 @@
     "time": 209,
     "timeDay": 94,
     "timeWeek": 128,
-    "timeMonth": 176,
+    "timeMonth": 175,
     "timeYear": 193,
     "dailyMinutesDown": {
       "2026-07-27": 216,
@@ -140,7 +140,7 @@
     "time": 541,
     "timeDay": 501,
     "timeWeek": 564,
-    "timeMonth": 582,
+    "timeMonth": 584,
     "timeYear": 561,
     "dailyMinutesDown": {
       "2026-01-26": 25,
@@ -169,7 +169,7 @@
     "time": 312,
     "timeDay": 169,
     "timeWeek": 272,
-    "timeMonth": 282,
+    "timeMonth": 283,
     "timeYear": 309,
     "dailyMinutesDown": {
       "2026-03-01": 26
@@ -189,7 +189,7 @@
     "time": 578,
     "timeDay": 181,
     "timeWeek": 316,
-    "timeMonth": 387,
+    "timeMonth": 389,
     "timeYear": 291,
     "dailyMinutesDown": {
       "2026-02-16": 32,
@@ -213,7 +213,7 @@
     "time": 358,
     "timeDay": 496,
     "timeWeek": 194,
-    "timeMonth": 214,
+    "timeMonth": 218,
     "timeYear": 323,
     "dailyMinutesDown": {
       "2026-03-01": 34,
@@ -260,7 +260,7 @@
     "time": 774,
     "timeDay": 554,
     "timeWeek": 630,
-    "timeMonth": 707,
+    "timeMonth": 697,
     "timeYear": 826,
     "dailyMinutesDown": {
       "2026-07-27": 211
@@ -272,15 +272,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/cipp.gomachado.com.ico",
     "slug": "cipp",
     "status": "up",
-    "uptime": "97.00%",
+    "uptime": "97.01%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "97.00%",
+    "uptimeYear": "97.01%",
     "time": 16966,
     "timeDay": 83,
     "timeWeek": 176,
-    "timeMonth": 341,
+    "timeMonth": 339,
     "timeYear": 16966,
     "dailyMinutesDown": {
       "2026-07-17": 60,
